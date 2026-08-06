@@ -8,31 +8,13 @@
   "plugins": [
     {
       "name": "superpowers",
-      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques. Also bundles the claude-seo SEO analysis skillset (25 sub-skills, 18 sub-agents) vendored from AgriciDaniel/claude-seo v2.2.4.",
       "version": "5.0.6",
       "source": "./",
       "author": {
         "name": "Jesse Vincent",
         "email": "jesse@fsck.com"
       }
-    },
-    {
-      "name": "claude-seo",
-      "description": "Comprehensive SEO analysis plugin for Claude Code. 25 sub-skills and 18 sub-agents, plus 8 optional MCP extensions (DataForSEO, Firecrawl, Banana, Ahrefs, SE Ranking, Profound, Bing Webmaster, Unlighthouse).",
-      "version": "2.2.4",
-      "source": {
-        "source": "github",
-        "repo": "AgriciDaniel/claude-seo",
-        "sha": "09d37c7b66ed3ca9c6efbdb765a805a6c76a8f01"
-      },
-      "author": {
-        "name": "AgriciDaniel",
-        "url": "https://github.com/AgriciDaniel"
-      },
-      "homepage": "https://claude-seo.md",
-      "repository": "https://github.com/AgriciDaniel/claude-seo",
-      "license": "MIT",
-      "category": "marketing"
     }
   ]
 }
