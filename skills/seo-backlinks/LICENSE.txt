@@ -1,0 +1,4 @@
+MIT License - see skills/seo/LICENSE-AgriciDaniel.txt for complete terms.
+
+Copyright (c) 2026 AgriciDaniel
+https://github.com/AgriciDaniel/claude-seo
